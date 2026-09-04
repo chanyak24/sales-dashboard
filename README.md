@@ -18,7 +18,7 @@ This analysis aims to answer the following questions:
 
 ## Dashboard
 
-![Sales Performance Dashboard](images/sales-dashboard.png)
+![Sales Performance Dashboard](images/sales_dashboard.png)
 
 The dashboard provides an interactive overview of:
 
